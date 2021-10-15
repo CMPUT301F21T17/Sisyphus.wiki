@@ -6,3 +6,5 @@ Welcome to the Sisyphus wiki!
 
 [Flow Diagram](https://github.com/CMPUT301F21T17/Sisyphus/wiki/Flow-Diagram)
 
+[CRC Cards](https://github.com/CMPUT301F21T17/Sisyphus/wiki/CRC-Cards)
+
