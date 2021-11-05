@@ -1,5 +1,18 @@
 CRC Cards
 ***
+UPDATED CRC CARDS:  The CRC cards have been updated to reflect TA feedback from part 2.  
+
+![UPDATED CRC Cards](https://github.com/CMPUT301F21T17/Sisyphus/files/7480890/301.Project.Part.2.CRC.Cards.pdf)
+
+https://user-images.githubusercontent.com/77754503/140466556-9a1d4ae2-61cd-48b3-ac0d-11c55b6a1872.PNG
+
+https://user-images.githubusercontent.com/77754503/140466219-b6295f24-a345-4d65-8b59-999628e09975.PNG
+
+
+
+
+
+
 The team worked together using the Lucid app to create all these CRC Cards describing our app.
 
 ![CRC Cards](https://github.com/CMPUT301F21T17/Sisyphus/blob/main/doc/CRC/Sisyphys%20CRC%20Cards.png)
