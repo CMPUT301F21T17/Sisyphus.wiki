@@ -12,6 +12,8 @@ https://stackoverflow.com/questions/47000854/firestore-query-by-date-range
 
 https://stackoverflow.com/questions/4105331/how-do-i-convert-from-int-to-string
 
+-https://www.youtube.com/watch?v=DOd6E6azS5I&ab_channel=EasyTuto
+
 Sean's citations:{
 https://docs.gradle.org/current/javadoc/org/gradle/api/initialization/resolve/RepositoriesMode.html
 
