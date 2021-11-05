@@ -8,3 +8,4 @@ Welcome to the Sisyphus wiki!
 
 [CRC Cards](https://github.com/CMPUT301F21T17/Sisyphus/wiki/CRC-Cards)
 
+[UML Class Diagram](https://github.com/CMPUT301F21T17/Sisyphus/wiki/UML-Class-Diagram)
