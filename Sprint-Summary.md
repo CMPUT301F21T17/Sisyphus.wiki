@@ -4,7 +4,7 @@ Master, directing standup-style meetings and helping group members prioritize ta
 PLANNING:<br/>
 Team members analyzed and discussed the most critical user stories to complete during the sprint, prioritizing tasks that were either fundamentally challenging, such as the Firebase setup/authentication/storage and the calendar, and those user stories that were core components of later user stories, such as adding habits or habit events. 
 
-User stories were assigned as follows:<br/>
+User stories were assigned as follows:<br/><br/>
 Sean and Leah: US 03.01.01<br/>
 -This user story required setting up multiple UIs and establishing all basic firebase connection and authentication, and was deemed both challenging and large.  As a result, it was started immediately and the work was split amongst two members in order. 
 
