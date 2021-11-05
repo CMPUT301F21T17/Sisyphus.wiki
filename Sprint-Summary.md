@@ -36,7 +36,7 @@ Saturday Oct 30th:
 Tuesday Nov 2: 
 -At this meeting, group members were asked to discuss their current progress, along with any issues they were facing.  Although integrations had been occurring over the past several days in preparation for the conclusion of the sprint, final integrations were discussed and performed to link the remaining elements of the project into one large project file, which was demonstrated to work successfully.  Remaining user stories were either accelerated or moved to a future sprint based on available group members and time constraints.  Due to time constraints, this meeting also served as the review meeting for the sprint.  
 
-SPRINT REVIEW:
+SPRINT REVIEW: </br>
 Attendance: All members present.
 
 At the conclusion of the sprint, all group members demonstrated what they had fully completed in terms of user stories, and showed the functionality of their work when integrated into the large product as a whole.  All of the initial user stories for the sprint were fully completed, barring some persistent errors and missing components from future stories.  The majority of assigned user stories were also completed, with only those that were deemed long-term prospects still being worked on.  Due to the riskier requirements having been prioritized, the vast majority of the project was functional and fully integrated into all other parts at this point in time. The remainder of the project time was no longer considered a sprint, as was spent addressing TA feedback, refining small portions of code, and handling unforeseen errors like javadoc creation.
