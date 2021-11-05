@@ -2,7 +2,7 @@ Storyboard and UI Mockup
 ***
 
 ### Project Part 3: Updated
-![Completed Updated Storyboard and UI Mockup](https://github.com/CMPUT301F21T17/Sisyphus/blob/main/doc/FluidUI%20storage.svg)
+![Completed Updated Storyboard and UI Mockup](https://github.com/CMPUT301F21T17/Sisyphus/blob/main/doc/SisyphusMockup2.png)
 
 ### Project Part 2:
 The Flow Diagram used as a basis for our storyboard: 
