@@ -12,7 +12,7 @@ https://stackoverflow.com/questions/47000854/firestore-query-by-date-range
 
 https://stackoverflow.com/questions/4105331/how-do-i-convert-from-int-to-string
 
-Sean's citations:
+Sean's citations:{
 https://docs.gradle.org/current/javadoc/org/gradle/api/initialization/resolve/RepositoriesMode.html
 
 https://firebase.google.com/docs/database/web/read-and-write
@@ -36,4 +36,5 @@ https://firebase.google.com/docs/reference/android/com/google/firebase/auth/Fire
 https://firebase.google.com/docs/reference/android/com/google/firebase/firestore/DocumentSnapshot#getId()
 
 https://firebase.google.com/docs/firestore/manage-data/add-data
+}
 
