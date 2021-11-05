@@ -13,4 +13,27 @@ https://stackoverflow.com/questions/47000854/firestore-query-by-date-range
 https://stackoverflow.com/questions/4105331/how-do-i-convert-from-int-to-string
 
 Sean's citations:
+https://docs.gradle.org/current/javadoc/org/gradle/api/initialization/resolve/RepositoriesMode.html
+
+https://firebase.google.com/docs/database/web/read-and-write
+
+https://firebase.google.com/docs/auth/android/password-auth#create_a_password-based_account
+
+https://github.com/firebase/snippets-android/blob/8184cba2c40842a180f91dcfb4a216e721cc6ae6/auth/app/src/main/java/com/google/firebase/quickstart/auth/EmailPasswordActivity.java#L49-L57
+
+https://developer.android.com/reference/android/content/Intent#public-constructors
+
+https://developer.android.com/reference/com/google/android/play/core/tasks/OnCompleteListener
+
+https://firebase.google.com/docs/reference/android/com/google/firebase/auth/FirebaseUser
+
+https://firebase.google.com/docs/firestore/query-data/get-data
+
+https://docs.oracle.com/javase/7/docs/api/java/lang/String.html
+
+https://firebase.google.com/docs/reference/android/com/google/firebase/auth/FirebaseUser
+
+https://firebase.google.com/docs/reference/android/com/google/firebase/firestore/DocumentSnapshot#getId()
+
+https://firebase.google.com/docs/firestore/manage-data/add-data
 
