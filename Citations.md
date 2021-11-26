@@ -42,9 +42,14 @@ https://firebase.google.com/docs/firestore/manage-data/add-data
 
 Map functionality (Gerard) {
 https://www.tabnine.com/code/java/classes/android.location.Geocoder
+
 https://developer.android.com/reference/android/location/Geocoder
+
 https://developer.android.com/training/basics/intents/result
+
 https://developers.google.com/maps/documentation/android-sdk/marker
+
 https://developers.google.com/maps/documentation/android-sdk/current-place-tutorial
+
 https://developers.google.com/maps/documentation/android-sdk/start#api-key
 }
