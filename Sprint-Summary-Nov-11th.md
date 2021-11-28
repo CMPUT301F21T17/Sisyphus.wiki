@@ -1,6 +1,6 @@
 Throughout the course of this project part, we had two major sprints, with the first starting on Nov 11th and lasting until Nov 18th. No individual group member was designated "Product Owner" due to the necessity of having all 6 members contribute to the project for the duration of the sprint, and the limited availability of the TA meant constant meetings were unviable. As a result, this role was not fully included. Sean occupied the role of unofficial Scrum Master, directing standup-style meetings and helping group members prioritize tasks.
 
-PLANNING: 
+PLANNING: </br>
 Team members analyzed and discussed the most critical user stories to complete during the sprint, prioritizing tasks that were either fundamentally challenging, such as adding external functionality like a map and the camera, those user stories that required notable revision or editing to other components, such as with moving habit events in a menu, and other tasks that would be critical to maintain good progress in throughout the course of the project, such as a more flexible and polished UI.
 
 User stories were assigned as follows:
