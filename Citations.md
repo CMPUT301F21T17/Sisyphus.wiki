@@ -53,3 +53,10 @@ https://developers.google.com/maps/documentation/android-sdk/current-place-tutor
 
 https://developers.google.com/maps/documentation/android-sdk/start#api-key
 }
+https://androidapps-development-blogs.medium.com/drag-and-drop-reorder-in-recyclerview-android-2a3093d16ba2
+
+https://stackoverflow.com/questions/46618601/how-to-create-update-multiple-documents-at-once-in-firestore
+
+https://www.youtube.com/watch?v=90khNCjWUEI
+
+https://stackoverflow.com/questions/63358146/why-does-intent-resolveactivitygetpackagemanager-return-null-even-though-the
