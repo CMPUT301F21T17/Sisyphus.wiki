@@ -42,6 +42,33 @@ https://firebase.google.com/docs/reference/android/com/google/firebase/auth/Fire
 https://firebase.google.com/docs/reference/android/com/google/firebase/firestore/DocumentSnapshot#getId()
 
 https://firebase.google.com/docs/firestore/manage-data/add-data
+
+https://docs.oracle.com/javase/7/docs/api/java/lang/Thread.html
+
+https://developer.android.com/reference/android/widget/ProgressBar
+
+https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html
+
+https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html
+
+https://docs.oracle.com/javase/8/docs/api/java/util/Date.html
+
+https://docs.oracle.com/javase/8/docs/api/java/time/Period.html
+
+https://docs.oracle.com/javase/8/docs/api/java/time/LocalDate.html
+
+https://docs.oracle.com/javase/8/docs/api/java/time/DayOfWeek.html
+
+https://docs.oracle.com/javase/8/docs/api/java/time/format/TextStyle.html
+
+https://docs.oracle.com/javase/7/docs/api/java/util/Locale.html
+
+https://developer.android.com/guide/fragments/dialogs
+
+https://docs.oracle.com/javase/7/docs/api/java/lang/String.html
+
+https://www.tutorialspoint.com/how-to-count-days-between-two-dates-in-java
+(Informed me of the existence of LocalDate)
 }
 
 Map functionality (Gerard) {
