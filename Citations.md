@@ -10,6 +10,10 @@ https://stackoverflow.com/questions/47000854/firestore-query-by-date-range
 
 (ViewHabitEvent)https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html
 
+(Camera) https://developer.android.com/guide/topics/media/camera
+
+(Social List) https://www.journaldev.com/9942/android-expandablelistview-example-tutorial
+
 https://stackoverflow.com/questions/4105331/how-do-i-convert-from-int-to-string
 
 -https://www.youtube.com/watch?v=DOd6E6azS5I&ab_channel=EasyTuto
