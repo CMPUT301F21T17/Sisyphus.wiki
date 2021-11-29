@@ -2,7 +2,7 @@ Storyboard and UI Mockup
 ***
 
 ### Project Part 4: Final
-![Completed and final Storyboard and UI diagram](https://github.com/CMPUT301F21T17/Sisyphus/blob/main/doc/Sisyphus_Storyboard_Final.png)
+![Completed and final Storyboard and UI diagram](https://github.com/CMPUT301F21T17/Sisyphus/blob/fc9dad896a904b6d1990b1fc0cb8c7133da0bf7f/doc/Sisyphus%20Storyboard%20Final.png)
 
 ### Project Part 3: Updated
 ![Completed Updated Storyboard and UI Mockup](https://github.com/CMPUT301F21T17/Sisyphus/blob/main/doc/SisyphusMockup2.png)
