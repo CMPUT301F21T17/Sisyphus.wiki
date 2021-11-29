@@ -2,8 +2,7 @@ CRC Cards
 ***
 
 FINAL CRC CARDS:  The CRC cards have been updated to include all new methods and classes added for part 4.
-![301 Project Part 4 CRC Cards](https://github.com/CMPUT301F21T17/Sisyphus/issues/62#issue-1065741755)
-
+![301 Project Part 4 CRC Cards](https://user-images.githubusercontent.com/77754503/143832423-64b52780-e9b4-4d05-9747-933c04dc57c5.png)
 
 UPDATED CRC CARDS:  The CRC cards have been updated to reflect TA feedback from part 2.  
 
